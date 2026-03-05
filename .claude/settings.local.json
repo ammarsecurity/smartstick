@@ -1,0 +1,13 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(node --version)",
+      "Bash(npx --version)",
+      "mcp__Claude_Preview__preview_start",
+      "Bash(gh auth status)",
+      "Bash(git init)",
+      "Bash(git add index.html .claude/)",
+      "Bash(git commit:*)"
+    ]
+  }
+}
